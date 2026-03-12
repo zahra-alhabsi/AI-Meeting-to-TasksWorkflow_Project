@@ -142,8 +142,26 @@ To ensure responsible AI usage:
 Example Input
 
 Meeting notes from the Rihal Website engineering meeting:
-```You are an AI project coordination assistant for a software development team. Context: The following text contains meeting notes from a project meeting. Task: Analyze the meeting notes and extract all actionable tasks. Requirements: 1. Identify clear action items. 2. Assign a priority level (High / Medium / Low). 3. Suggest a possible owner if mentioned. 4. Identify any blockers or dependencies. Output Format: Task | Priority | Suggested Owner | Deadline | Notes
-Meeting Notes:Project: Rihal Website v2 – Weekly Engineering Sync Date: March 12 Discussion Points: • The CareersHero section still has responsive issues on mobile screens. • Zahra will fix the layout problem and test on different breakpoints. • Ahmed needs to review the Footer component pull request before merging. • Arabic translations for the homepage are still incomplete. • The navigation menu is not working correctly on small devices. • A login page error was reported by multiple users. • The team needs to prepare a demo for the upcoming stakeholder meeting on Friday. • The design team will provide updated icons for the navigation bar.
+```You are an AI project coordination assistant for a software development team.
+Context: The following text contains meeting notes from a project meeting. 
+Task: Analyze the meeting notes and extract all actionable tasks. 
+Requirements: 1. Identify clear action items. 
+2. Assign a priority level (High / Medium / Low).
+3. Suggest a possible owner if mentioned. 
+4. Identify any blockers or dependencies.
+Output Format: Task | Priority | Suggested Owner | Deadline | Notes
+Meeting Notes:
+Project: Rihal Website v2 – Weekly Engineering Sync 
+Date: March 12 
+Discussion Points:
+• The CareersHero section still has responsive issues on mobile screens.
+• Zahra will fix the layout problem and test on different breakpoints.
+• Ahmed needs to review the Footer component pull request before merging. 
+• Arabic translations for the homepage are still incomplete. 
+• The navigation menu is not working correctly on small devices.
+• A login page error was reported by multiple users.
+• The team needs to prepare a demo for the upcoming stakeholder meeting on Friday.
+• The design team will provide updated icons for the navigation bar.
 ```
 
 Example AI Output
